@@ -59,3 +59,5 @@ epoch atomically and resumes automatically after a session dies. For 3-5x faster
 * Resizing is area-interpolation via OpenCV with or without the cache; keep `data.cache.*` identical between training and evaluation of a study.
 * Not validated on real NIH/CheXpert data in this environment (no dataset or GPU access): the test-suite exercises every stage on synthetic data. Expect to tune LR/epochs; the code paths are the part that is verified.
 * Labels are report-mined and noisy (Oakden-Rayner); treat absolute AUROC accordingly.
+
+Video URL:-https://drive.google.com/file/d/1YZtxY3u2psjw69cunPiWu0d9Q4Chn0Rf/view?usp=sharing
