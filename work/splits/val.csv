@@ -1,0 +1,816 @@
+image,finding_labels,patient_id,age,sex,view,path,Atelectasis,Cardiomegaly,Effusion,Pneumonia,Pneumothorax,Consolidation,Edema,split
+00000034_000.png,Emphysema,34,74,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000034_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000034_001.png,No Finding,34,76,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000034_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000103_000.png,Mass,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000103_001.png,Mass|Pneumothorax,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_001.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00000103_002.png,Mass|Pneumothorax,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_002.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00000103_003.png,Pneumothorax,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_003.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00000103_004.png,Mass|Pneumothorax,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_004.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00000103_005.png,Mass|Pneumothorax,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_005.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00000103_006.png,Pneumothorax,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_006.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00000103_007.png,Mass|Pneumothorax,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_007.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00000103_008.png,Mass,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000103_009.png,Mass|Pneumothorax,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_009.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00000103_010.png,Atelectasis|Mass,103,60,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_010.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000103_011.png,Atelectasis|Mass,103,59,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000103_011.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000279_000.png,No Finding,279,68,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000279_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000291_000.png,No Finding,291,64,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000291_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000307_000.png,Atelectasis,307,57,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000307_000.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000337_000.png,Atelectasis|Effusion|Mass,337,75,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000337_000.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00000374_000.png,Cardiomegaly,374,75,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000374_000.png,0.0,1.0,0.0,0.0,0.0,0.0,0.0,val
+00000389_000.png,No Finding,389,65,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000389_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000417_000.png,No Finding,417,38,M,AP,C:\Users\fcaka\Downloads\nih\images_001\images\00000417_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000417_001.png,No Finding,417,38,M,AP,C:\Users\fcaka\Downloads\nih\images_001\images\00000417_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000417_002.png,No Finding,417,38,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000417_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000417_003.png,No Finding,417,38,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000417_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000417_004.png,No Finding,417,38,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000417_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000417_005.png,Pneumothorax,417,38,M,AP,C:\Users\fcaka\Downloads\nih\images_001\images\00000417_005.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00000456_000.png,No Finding,456,55,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000456_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000456_001.png,No Finding,456,58,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000456_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000525_000.png,No Finding,525,37,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000525_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000543_000.png,No Finding,543,20,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000543_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000594_000.png,No Finding,594,67,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000594_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000595_000.png,Pleural_Thickening,595,70,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000595_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000599_000.png,No Finding,599,60,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000599_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000646_000.png,Infiltration,646,61,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000646_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000646_001.png,Nodule,646,62,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000646_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000646_002.png,No Finding,646,64,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000646_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000646_003.png,No Finding,646,52,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000646_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000646_004.png,No Finding,646,53,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000646_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000646_005.png,No Finding,646,54,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000646_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000646_006.png,Cardiomegaly|Effusion,646,56,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000646_006.png,0.0,1.0,1.0,0.0,0.0,0.0,0.0,val
+00000646_007.png,No Finding,646,59,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000646_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000650_000.png,No Finding,650,88,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000650_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000651_000.png,No Finding,651,39,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000651_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000743_000.png,No Finding,743,77,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000743_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000743_001.png,No Finding,743,64,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000743_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000743_002.png,No Finding,743,66,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000743_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000743_003.png,No Finding,743,70,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000743_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000879_000.png,No Finding,879,60,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000879_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000914_000.png,No Finding,914,64,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000914_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000914_001.png,No Finding,914,65,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000914_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000914_002.png,No Finding,914,66,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000914_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000914_003.png,No Finding,914,66,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000914_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000914_004.png,No Finding,914,68,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000914_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000914_005.png,No Finding,914,69,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000914_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000927_000.png,No Finding,927,53,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000927_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000927_001.png,No Finding,927,54,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000927_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000927_002.png,No Finding,927,54,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000927_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000927_003.png,No Finding,927,55,M,AP,C:\Users\fcaka\Downloads\nih\images_001\images\00000927_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000927_004.png,Effusion,927,54,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000927_004.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00000989_000.png,Nodule,989,72,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000989_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00000989_001.png,Consolidation|Infiltration,989,72,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000989_001.png,0.0,0.0,0.0,0.0,0.0,1.0,0.0,val
+00000989_002.png,No Finding,989,72,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00000989_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001002_000.png,No Finding,1002,55,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001002_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001070_000.png,No Finding,1070,83,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001070_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001070_001.png,No Finding,1070,85,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001070_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001096_000.png,No Finding,1096,59,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001096_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001096_001.png,Cardiomegaly|Effusion,1096,62,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001096_001.png,0.0,1.0,1.0,0.0,0.0,0.0,0.0,val
+00001096_002.png,No Finding,1096,62,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001096_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001098_000.png,No Finding,1098,52,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001098_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001145_000.png,No Finding,1145,28,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001145_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001145_001.png,Atelectasis|Infiltration,1145,30,M,AP,C:\Users\fcaka\Downloads\nih\images_001\images\00001145_001.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001145_002.png,Effusion|Infiltration,1145,30,M,AP,C:\Users\fcaka\Downloads\nih\images_001\images\00001145_002.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00001145_003.png,Mass,1145,27,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001145_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001145_004.png,No Finding,1145,28,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001145_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001185_000.png,No Finding,1185,57,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001185_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001234_000.png,No Finding,1234,55,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001234_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001238_000.png,Fibrosis,1238,23,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001238_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001238_001.png,No Finding,1238,13,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001238_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001238_002.png,No Finding,1238,14,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001238_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001238_003.png,No Finding,1238,15,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001238_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001241_000.png,No Finding,1241,50,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001241_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001253_000.png,No Finding,1253,54,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001253_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001253_001.png,No Finding,1253,54,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001253_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001253_002.png,No Finding,1253,46,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001253_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001253_003.png,No Finding,1253,46,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001253_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001253_004.png,No Finding,1253,47,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001253_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001253_005.png,No Finding,1253,50,M,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001253_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001305_000.png,No Finding,1305,31,M,AP,C:\Users\fcaka\Downloads\nih\images_001\images\00001305_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001305_001.png,No Finding,1305,31,M,AP,C:\Users\fcaka\Downloads\nih\images_001\images\00001305_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001322_000.png,No Finding,1322,72,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001322_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001322_001.png,Nodule,1322,74,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001322_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001322_002.png,Infiltration,1322,74,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001322_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001322_003.png,Effusion|Mass,1322,75,F,AP,C:\Users\fcaka\Downloads\nih\images_001\images\00001322_003.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00001322_004.png,Atelectasis,1322,74,F,PA,C:\Users\fcaka\Downloads\nih\images_001\images\00001322_004.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001379_000.png,No Finding,1379,51,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001379_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001396_000.png,No Finding,1396,65,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001396_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001400_000.png,Infiltration,1400,81,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001400_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001481_000.png,Nodule,1481,53,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001481_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001481_001.png,No Finding,1481,53,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001481_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001482_000.png,No Finding,1482,59,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001482_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001482_001.png,No Finding,1482,59,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001482_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001497_000.png,No Finding,1497,17,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001497_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001521_000.png,No Finding,1521,56,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001521_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001538_000.png,No Finding,1538,16,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001538_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001538_001.png,No Finding,1538,17,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001538_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001600_000.png,Atelectasis,1600,45,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001600_000.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001600_001.png,No Finding,1600,45,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001600_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001677_000.png,No Finding,1677,47,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001677_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_000.png,No Finding,1689,38,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_001.png,Infiltration,1689,42,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_002.png,No Finding,1689,42,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_003.png,No Finding,1689,42,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_004.png,No Finding,1689,42,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_005.png,Fibrosis,1689,43,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_006.png,No Finding,1689,43,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_007.png,Effusion,1689,44,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_007.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00001689_008.png,No Finding,1689,45,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_009.png,No Finding,1689,45,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_010.png,No Finding,1689,45,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_010.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_011.png,No Finding,1689,46,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_011.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_012.png,No Finding,1689,46,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_012.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_013.png,Pleural_Thickening,1689,46,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_013.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_014.png,No Finding,1689,46,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_014.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_015.png,No Finding,1689,46,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_015.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001689_016.png,No Finding,1689,46,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001689_016.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001690_000.png,No Finding,1690,51,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001690_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001690_001.png,No Finding,1690,42,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001690_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001690_002.png,No Finding,1690,43,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001690_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001690_003.png,Infiltration,1690,43,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001690_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001692_000.png,Infiltration,1692,67,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001692_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001692_001.png,No Finding,1692,60,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001692_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001733_000.png,No Finding,1733,16,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001733_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001733_001.png,No Finding,1733,17,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001733_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001733_002.png,No Finding,1733,17,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001733_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001798_000.png,No Finding,1798,37,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001798_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_000.png,No Finding,1872,50,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_001.png,Atelectasis,1872,50,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_001.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_002.png,Atelectasis|Infiltration,1872,50,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_002.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_003.png,No Finding,1872,39,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_004.png,Infiltration|Pneumonia,1872,39,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_004.png,0.0,0.0,0.0,1.0,0.0,0.0,0.0,val
+00001872_005.png,No Finding,1872,39,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_006.png,No Finding,1872,39,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_007.png,No Finding,1872,39,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_008.png,No Finding,1872,39,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_009.png,No Finding,1872,39,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_010.png,Infiltration,1872,39,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_010.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_011.png,No Finding,1872,39,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_011.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_012.png,Atelectasis|Pleural_Thickening,1872,40,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_012.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_013.png,No Finding,1872,40,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_013.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001872_014.png,No Finding,1872,41,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001872_014.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001920_000.png,No Finding,1920,27,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001920_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001920_001.png,Nodule,1920,28,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001920_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001968_000.png,Pneumothorax,1968,43,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001968_000.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00001968_001.png,Consolidation|Nodule,1968,44,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001968_001.png,0.0,0.0,0.0,0.0,0.0,1.0,0.0,val
+00001968_002.png,No Finding,1968,46,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001968_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001968_003.png,No Finding,1968,35,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001968_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001968_004.png,Nodule,1968,35,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001968_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00001968_005.png,Edema|Infiltration,1968,40,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00001968_005.png,0.0,0.0,0.0,0.0,0.0,0.0,1.0,val
+00001968_006.png,Infiltration|Mass|Nodule,1968,41,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00001968_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002019_000.png,No Finding,2019,35,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002019_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002019_001.png,Infiltration,2019,35,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002019_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002023_000.png,No Finding,2023,44,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002023_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002023_001.png,No Finding,2023,46,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002023_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002023_002.png,No Finding,2023,48,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002023_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002089_000.png,Hernia,2089,65,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002089_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002089_001.png,Hernia,2089,66,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002089_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002089_002.png,Atelectasis|Effusion,2089,67,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002089_002.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00002124_000.png,No Finding,2124,40,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002124_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002157_000.png,No Finding,2157,44,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002157_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002174_000.png,Pneumothorax,2174,43,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002174_000.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00002174_001.png,No Finding,2174,45,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002174_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002225_000.png,No Finding,2225,54,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002225_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002225_001.png,Infiltration,2225,54,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002225_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002225_002.png,No Finding,2225,54,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002225_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002225_003.png,No Finding,2225,54,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002225_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002225_004.png,No Finding,2225,55,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002225_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002225_005.png,Infiltration,2225,57,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002225_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002225_006.png,No Finding,2225,62,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002225_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002259_000.png,No Finding,2259,51,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002259_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002283_000.png,No Finding,2283,45,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002283_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002310_000.png,No Finding,2310,39,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002310_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002329_000.png,Fibrosis|Nodule,2329,56,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002329_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002329_001.png,No Finding,2329,57,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002329_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002348_000.png,No Finding,2348,19,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002348_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002348_001.png,No Finding,2348,21,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002348_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002362_000.png,No Finding,2362,43,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002362_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002415_000.png,No Finding,2415,25,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002415_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002415_001.png,No Finding,2415,26,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002415_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002415_002.png,No Finding,2415,26,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002415_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002508_000.png,No Finding,2508,79,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002508_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002508_001.png,No Finding,2508,71,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002508_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002563_000.png,No Finding,2563,38,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002563_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002566_000.png,No Finding,2566,36,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002566_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002566_001.png,Fibrosis,2566,38,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002566_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002566_002.png,Infiltration,2566,40,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002566_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002566_003.png,Atelectasis,2566,40,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002566_003.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002573_000.png,No Finding,2573,17,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002573_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002581_000.png,No Finding,2581,59,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002581_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002634_000.png,Infiltration|Pneumonia,2634,51,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002634_000.png,0.0,0.0,0.0,1.0,0.0,0.0,0.0,val
+00002654_000.png,No Finding,2654,69,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002654_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002719_000.png,No Finding,2719,70,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002719_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002719_001.png,No Finding,2719,70,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002719_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002719_002.png,No Finding,2719,70,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002719_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002805_000.png,Pleural_Thickening,2805,48,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002805_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002866_000.png,No Finding,2866,17,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002866_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002866_001.png,No Finding,2866,6,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002866_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002866_002.png,No Finding,2866,7,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002866_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002866_003.png,No Finding,2866,8,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002866_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002866_004.png,No Finding,2866,11,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002866_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002866_005.png,No Finding,2866,12,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002866_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_000.png,No Finding,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_001.png,No Finding,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_002.png,No Finding,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_003.png,Infiltration,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_004.png,No Finding,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_005.png,Infiltration,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_006.png,Edema|Effusion,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_006.png,0.0,0.0,1.0,0.0,0.0,0.0,1.0,val
+00002892_007.png,Consolidation,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_007.png,0.0,0.0,0.0,0.0,0.0,1.0,0.0,val
+00002892_008.png,Effusion|Emphysema,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_008.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00002892_009.png,No Finding,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_010.png,No Finding,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_010.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_011.png,No Finding,2892,49,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_011.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_012.png,No Finding,2892,49,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_012.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002892_013.png,No Finding,2892,49,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002892_013.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002897_000.png,No Finding,2897,43,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002897_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002928_000.png,No Finding,2928,43,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002928_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00002928_001.png,No Finding,2928,45,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00002928_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003011_000.png,No Finding,3011,39,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003011_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003011_001.png,No Finding,3011,41,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003011_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003011_002.png,No Finding,3011,41,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003011_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003011_003.png,No Finding,3011,42,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003011_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003011_004.png,Pneumothorax,3011,45,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003011_004.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00003023_000.png,No Finding,3023,37,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003023_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003039_000.png,Fibrosis,3039,72,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003039_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003068_000.png,No Finding,3068,61,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003068_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003068_001.png,No Finding,3068,61,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003068_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003068_002.png,No Finding,3068,62,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003068_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003068_003.png,No Finding,3068,62,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003068_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003068_004.png,No Finding,3068,51,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003068_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003068_005.png,No Finding,3068,52,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003068_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003068_006.png,No Finding,3068,53,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003068_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003068_007.png,No Finding,3068,54,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003068_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003091_000.png,Cardiomegaly,3091,40,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003091_000.png,0.0,1.0,0.0,0.0,0.0,0.0,0.0,val
+00003091_001.png,No Finding,3091,42,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003091_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003154_000.png,Atelectasis,3154,70,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003154_000.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003154_001.png,No Finding,3154,72,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003154_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003196_000.png,No Finding,3196,53,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003196_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003227_000.png,No Finding,3227,15,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003227_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003227_001.png,No Finding,3227,16,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003227_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003227_002.png,No Finding,3227,17,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003227_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003227_003.png,No Finding,3227,17,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003227_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003227_004.png,No Finding,3227,18,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003227_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003262_000.png,No Finding,3262,59,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003262_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003262_001.png,No Finding,3262,59,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003262_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003262_002.png,No Finding,3262,59,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003262_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003262_003.png,Atelectasis,3262,59,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003262_003.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003262_004.png,No Finding,3262,59,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003262_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003266_000.png,Infiltration,3266,61,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003266_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003320_000.png,No Finding,3320,20,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003320_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003320_001.png,No Finding,3320,21,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003320_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003320_002.png,No Finding,3320,22,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003320_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003320_003.png,No Finding,3320,22,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003320_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003348_000.png,Pneumothorax,3348,46,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003348_000.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00003348_001.png,Pneumothorax,3348,46,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003348_001.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00003348_002.png,Pleural_Thickening|Pneumothorax,3348,46,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003348_002.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00003348_003.png,No Finding,3348,46,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003348_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003348_004.png,No Finding,3348,46,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003348_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003348_005.png,No Finding,3348,48,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003348_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003348_006.png,Fibrosis,3348,49,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003348_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003350_000.png,Cardiomegaly,3350,53,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003350_000.png,0.0,1.0,0.0,0.0,0.0,0.0,0.0,val
+00003424_000.png,No Finding,3424,67,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003424_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003424_001.png,No Finding,3424,67,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003424_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003478_000.png,No Finding,3478,16,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003478_001.png,No Finding,3478,16,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003478_002.png,No Finding,3478,16,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003478_003.png,No Finding,3478,16,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003478_004.png,No Finding,3478,16,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003478_005.png,No Finding,3478,16,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003478_006.png,Consolidation,3478,16,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_006.png,0.0,0.0,0.0,0.0,0.0,1.0,0.0,val
+00003478_007.png,No Finding,3478,19,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003478_008.png,No Finding,3478,22,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003478_009.png,No Finding,3478,22,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003478_010.png,No Finding,3478,22,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003478_010.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_000.png,No Finding,3548,70,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_001.png,No Finding,3548,72,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_002.png,No Finding,3548,72,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_003.png,Atelectasis,3548,72,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_003.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_004.png,Atelectasis,3548,72,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_004.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_005.png,No Finding,3548,72,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_006.png,No Finding,3548,73,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_007.png,No Finding,3548,73,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_008.png,No Finding,3548,73,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_009.png,No Finding,3548,73,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_010.png,Atelectasis|Edema|Effusion,3548,73,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_010.png,1.0,0.0,1.0,0.0,0.0,0.0,1.0,val
+00003548_011.png,Atelectasis|Edema|Effusion,3548,73,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_011.png,1.0,0.0,1.0,0.0,0.0,0.0,1.0,val
+00003548_012.png,No Finding,3548,73,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_012.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_013.png,No Finding,3548,73,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_013.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003548_014.png,Consolidation,3548,73,M,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003548_014.png,0.0,0.0,0.0,0.0,0.0,1.0,0.0,val
+00003611_000.png,Emphysema|Nodule,3611,24,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003611_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003611_001.png,Emphysema|Nodule,3611,24,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003611_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003611_002.png,Infiltration|Pneumothorax,3611,24,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003611_002.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00003611_003.png,Emphysema,3611,24,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003611_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003611_004.png,Infiltration|Pneumothorax,3611,24,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003611_004.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00003611_005.png,Infiltration|Nodule|Pneumothorax,3611,24,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003611_005.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00003611_006.png,Pneumothorax,3611,24,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003611_006.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00003611_007.png,No Finding,3611,24,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003611_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003613_000.png,No Finding,3613,54,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003613_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003618_000.png,No Finding,3618,70,F,AP,C:\Users\fcaka\Downloads\nih\images_002\images\00003618_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003678_000.png,No Finding,3678,46,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003678_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003678_001.png,Pleural_Thickening,3678,47,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003678_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003723_000.png,No Finding,3723,60,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003723_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003723_001.png,No Finding,3723,60,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003723_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003723_002.png,No Finding,3723,60,F,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003723_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003820_000.png,No Finding,3820,87,M,PA,C:\Users\fcaka\Downloads\nih\images_002\images\00003820_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003946_000.png,No Finding,3946,13,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00003946_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00003975_000.png,No Finding,3975,46,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00003975_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004028_000.png,No Finding,4028,5,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004028_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004028_001.png,Infiltration|Mass,4028,6,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004028_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004039_000.png,No Finding,4039,59,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004039_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004040_000.png,No Finding,4040,57,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004040_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004040_001.png,No Finding,4040,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004040_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004040_002.png,Emphysema,4040,61,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004040_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004040_003.png,Emphysema,4040,61,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004040_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004040_004.png,Emphysema,4040,61,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004040_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004073_000.png,Infiltration,4073,25,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004073_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004073_001.png,No Finding,4073,25,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004073_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004073_002.png,No Finding,4073,29,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004073_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004092_000.png,No Finding,4092,62,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004092_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004092_001.png,No Finding,4092,62,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004092_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004092_002.png,No Finding,4092,63,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004092_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004092_003.png,No Finding,4092,63,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004092_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004092_004.png,Pneumothorax,4092,64,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004092_004.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00004103_000.png,Pneumothorax,4103,53,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004103_000.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00004103_001.png,No Finding,4103,53,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004103_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004158_000.png,No Finding,4158,44,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004158_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004158_001.png,No Finding,4158,46,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004158_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004163_000.png,Nodule,4163,48,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004163_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004163_001.png,Mass,4163,49,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004163_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004163_002.png,No Finding,4163,49,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004163_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004163_003.png,Effusion,4163,49,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004163_003.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00004163_004.png,Consolidation|Pneumothorax,4163,50,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004163_004.png,0.0,0.0,0.0,0.0,1.0,1.0,0.0,val
+00004163_005.png,Atelectasis|Effusion|Pneumothorax,4163,50,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004163_005.png,1.0,0.0,1.0,0.0,1.0,0.0,0.0,val
+00004163_006.png,No Finding,4163,50,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004163_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004163_007.png,Effusion,4163,52,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004163_007.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00004187_000.png,No Finding,4187,46,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004187_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004187_001.png,No Finding,4187,47,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004187_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004187_002.png,No Finding,4187,49,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004187_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004218_000.png,Atelectasis|Consolidation,4218,32,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004218_000.png,1.0,0.0,0.0,0.0,0.0,1.0,0.0,val
+00004218_001.png,Infiltration,4218,32,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004218_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004218_002.png,Atelectasis|Infiltration,4218,32,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004218_002.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004218_003.png,No Finding,4218,32,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004218_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004235_000.png,Atelectasis,4235,27,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004235_000.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004235_001.png,No Finding,4235,29,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004235_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004235_002.png,No Finding,4235,29,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004235_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004235_003.png,No Finding,4235,30,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004235_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004235_004.png,No Finding,4235,30,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004235_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004235_005.png,No Finding,4235,30,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004235_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004235_006.png,No Finding,4235,30,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004235_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004262_000.png,No Finding,4262,70,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004262_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004264_000.png,No Finding,4264,59,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004264_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004264_001.png,No Finding,4264,60,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004264_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004288_000.png,No Finding,4288,22,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004288_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004301_000.png,Infiltration|Mass,4301,29,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004301_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004345_000.png,No Finding,4345,73,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004345_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004380_000.png,No Finding,4380,21,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004380_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004429_000.png,No Finding,4429,55,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004429_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004434_000.png,No Finding,4434,47,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004434_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_000.png,No Finding,4470,36,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_001.png,No Finding,4470,37,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_002.png,No Finding,4470,37,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_003.png,No Finding,4470,37,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_004.png,No Finding,4470,37,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_005.png,Atelectasis,4470,37,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_005.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_006.png,Atelectasis,4470,37,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_006.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_007.png,No Finding,4470,37,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_008.png,No Finding,4470,37,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_009.png,No Finding,4470,37,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004470_010.png,No Finding,4470,37,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004470_010.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004479_000.png,Cardiomegaly,4479,46,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004479_000.png,0.0,1.0,0.0,0.0,0.0,0.0,0.0,val
+00004483_000.png,No Finding,4483,31,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004483_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004536_000.png,No Finding,4536,60,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004536_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004536_001.png,Atelectasis|Effusion|Infiltration,4536,60,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004536_001.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00004599_000.png,Cardiomegaly,4599,72,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004599_000.png,0.0,1.0,0.0,0.0,0.0,0.0,0.0,val
+00004637_000.png,No Finding,4637,47,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004637_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004683_000.png,No Finding,4683,33,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004683_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004683_001.png,No Finding,4683,33,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004683_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004683_002.png,No Finding,4683,33,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004683_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004699_000.png,No Finding,4699,10,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004699_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004699_001.png,No Finding,4699,14,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004699_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004715_000.png,No Finding,4715,57,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004715_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004747_000.png,Emphysema|Fibrosis|Hernia|Infiltration|Pleural_Thickening,4747,82,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004747_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004747_001.png,Fibrosis,4747,82,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004747_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004749_000.png,No Finding,4749,62,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004749_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004749_001.png,No Finding,4749,62,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004749_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004749_002.png,No Finding,4749,62,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004749_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004772_000.png,No Finding,4772,50,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004772_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004772_001.png,Effusion,4772,43,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004772_001.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00004772_002.png,No Finding,4772,44,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004772_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004772_003.png,No Finding,4772,48,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004772_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004772_004.png,No Finding,4772,49,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004772_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004810_000.png,Infiltration,4810,61,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00004810_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004883_000.png,Infiltration,4883,55,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004883_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004883_001.png,No Finding,4883,57,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004883_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004883_002.png,No Finding,4883,56,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004883_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004936_000.png,No Finding,4936,49,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004936_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00004936_001.png,No Finding,4936,50,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00004936_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005007_000.png,No Finding,5007,78,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005007_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005053_000.png,Nodule,5053,57,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005053_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005053_001.png,No Finding,5053,59,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005053_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005055_000.png,No Finding,5055,30,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005055_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005082_000.png,No Finding,5082,47,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005082_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005084_000.png,No Finding,5084,68,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005084_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005123_000.png,No Finding,5123,26,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005123_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005196_000.png,Nodule,5196,60,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005196_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005210_000.png,No Finding,5210,70,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005210_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005238_000.png,No Finding,5238,32,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005238_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005238_001.png,No Finding,5238,33,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005238_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005238_002.png,Atelectasis|Fibrosis|Infiltration,5238,35,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005238_002.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005238_003.png,Atelectasis,5238,35,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005238_003.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005303_000.png,No Finding,5303,47,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005303_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005306_000.png,Infiltration,5306,40,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005306_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005351_000.png,No Finding,5351,71,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005351_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005377_000.png,Consolidation|Nodule,5377,53,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005377_000.png,0.0,0.0,0.0,0.0,0.0,1.0,0.0,val
+00005394_000.png,No Finding,5394,32,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005394_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005407_000.png,Atelectasis|Effusion|Infiltration,5407,42,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005407_000.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00005424_000.png,No Finding,5424,71,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005424_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005424_001.png,No Finding,5424,74,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005424_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005500_000.png,No Finding,5500,27,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005500_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005548_000.png,No Finding,5548,33,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005548_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005568_000.png,No Finding,5568,12,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005568_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005588_000.png,No Finding,5588,44,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005588_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005627_000.png,No Finding,5627,59,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005627_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005672_000.png,No Finding,5672,51,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005672_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005726_000.png,Emphysema|Pneumothorax,5726,62,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005726_000.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00005726_001.png,Atelectasis,5726,62,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005726_001.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005726_002.png,Atelectasis|Pleural_Thickening|Pneumothorax,5726,62,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005726_002.png,1.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00005726_003.png,No Finding,5726,63,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005726_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005726_004.png,Atelectasis,5726,63,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005726_004.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005726_005.png,Atelectasis,5726,63,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005726_005.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005726_006.png,Atelectasis,5726,63,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005726_006.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005726_007.png,Atelectasis,5726,63,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005726_007.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_000.png,No Finding,5750,21,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_001.png,No Finding,5750,24,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_002.png,No Finding,5750,23,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_003.png,Consolidation|Effusion|Infiltration,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_003.png,0.0,0.0,1.0,0.0,0.0,1.0,0.0,val
+00005750_004.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_005.png,Effusion,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_005.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00005750_006.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_007.png,No Finding,5750,23,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_008.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_009.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_010.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_010.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_011.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_011.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_012.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_012.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_013.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_013.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_014.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_014.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_015.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_015.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_016.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_016.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_017.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_017.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_018.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_018.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_019.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_019.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_020.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_020.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_021.png,Cardiomegaly|Effusion,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_021.png,0.0,1.0,1.0,0.0,0.0,0.0,0.0,val
+00005750_022.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_022.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_023.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_023.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_024.png,Infiltration,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_024.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_025.png,Effusion|Infiltration,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_025.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00005750_026.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_026.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_027.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_027.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_028.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_028.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_029.png,Cardiomegaly,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_029.png,0.0,1.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_030.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_030.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_031.png,No Finding,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_031.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005750_032.png,Effusion,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_032.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00005750_033.png,Atelectasis|Effusion,5750,24,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005750_033.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00005769_000.png,No Finding,5769,34,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005769_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005807_000.png,No Finding,5807,35,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005807_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005807_001.png,No Finding,5807,35,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005807_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005819_000.png,No Finding,5819,38,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005819_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005896_000.png,No Finding,5896,55,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005896_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005896_001.png,No Finding,5896,55,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005896_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005907_000.png,No Finding,5907,35,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005907_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005907_001.png,No Finding,5907,35,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005907_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005907_002.png,No Finding,5907,35,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005907_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005907_003.png,No Finding,5907,35,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005907_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005907_004.png,No Finding,5907,35,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005907_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005907_005.png,No Finding,5907,35,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005907_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005907_006.png,No Finding,5907,35,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005907_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005907_007.png,No Finding,5907,35,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005907_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005907_008.png,No Finding,5907,35,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00005907_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00005925_000.png,No Finding,5925,42,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00005925_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006038_000.png,No Finding,6038,40,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006038_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006038_001.png,No Finding,6038,41,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006038_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006038_002.png,Atelectasis,6038,41,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006038_002.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006038_003.png,No Finding,6038,42,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006038_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006039_000.png,No Finding,6039,57,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006039_001.png,No Finding,6039,58,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006039_002.png,Consolidation|Effusion,6039,58,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_002.png,0.0,0.0,1.0,0.0,0.0,1.0,0.0,val
+00006039_003.png,Consolidation|Effusion,6039,58,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_003.png,0.0,0.0,1.0,0.0,0.0,1.0,0.0,val
+00006039_004.png,Consolidation|Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_004.png,0.0,0.0,1.0,0.0,0.0,1.0,0.0,val
+00006039_005.png,Consolidation|Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_005.png,0.0,0.0,1.0,0.0,0.0,1.0,0.0,val
+00006039_006.png,Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_006.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_007.png,Edema|Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_007.png,0.0,0.0,1.0,0.0,0.0,0.0,1.0,val
+00006039_008.png,Effusion|Infiltration|Mass,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_008.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_009.png,Atelectasis|Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_009.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_010.png,Effusion|Infiltration|Mass,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_010.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_011.png,Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_011.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_012.png,Atelectasis|Effusion|Infiltration,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_012.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_013.png,No Finding,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_013.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006039_014.png,Effusion|Infiltration,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_014.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_015.png,Consolidation|Effusion|Infiltration,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_015.png,0.0,0.0,1.0,0.0,0.0,1.0,0.0,val
+00006039_016.png,Effusion|Infiltration,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_016.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_017.png,Atelectasis|Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_017.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_018.png,Atelectasis|Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_018.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_019.png,Consolidation,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_019.png,0.0,0.0,0.0,0.0,0.0,1.0,0.0,val
+00006039_020.png,No Finding,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_020.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006039_021.png,Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_021.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_022.png,Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_022.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006039_023.png,Effusion,6039,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006039_023.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006082_000.png,Nodule,6082,30,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006082_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006089_000.png,No Finding,6089,60,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006089_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006175_000.png,No Finding,6175,38,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006175_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006259_000.png,No Finding,6259,33,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006259_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006341_000.png,Cardiomegaly,6341,44,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006341_000.png,0.0,1.0,0.0,0.0,0.0,0.0,0.0,val
+00006341_001.png,No Finding,6341,44,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006341_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006341_002.png,No Finding,6341,44,F,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006341_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006357_000.png,No Finding,6357,42,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006357_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006424_000.png,No Finding,6424,31,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006424_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006473_000.png,No Finding,6473,91,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006473_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006473_001.png,No Finding,6473,91,F,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006473_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_000.png,No Finding,6519,57,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_001.png,No Finding,6519,57,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_002.png,No Finding,6519,57,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_003.png,No Finding,6519,57,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_004.png,No Finding,6519,57,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_005.png,No Finding,6519,57,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_006.png,No Finding,6519,58,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_007.png,No Finding,6519,58,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_008.png,No Finding,6519,59,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_009.png,No Finding,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_010.png,Infiltration,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_010.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_011.png,Infiltration,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_011.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_012.png,No Finding,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_012.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_013.png,No Finding,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_013.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_014.png,No Finding,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_014.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_015.png,Edema|Pneumonia,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_015.png,0.0,0.0,0.0,1.0,0.0,0.0,1.0,val
+00006519_016.png,Edema|Pneumonia,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_016.png,0.0,0.0,0.0,1.0,0.0,0.0,1.0,val
+00006519_017.png,Infiltration,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_017.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_018.png,No Finding,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_018.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_019.png,Infiltration,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_019.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_020.png,No Finding,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_020.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_021.png,Effusion,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_021.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006519_022.png,Effusion,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_022.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006519_023.png,Infiltration,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_023.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_024.png,Mass,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_024.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_025.png,Atelectasis|Effusion|Infiltration,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_025.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006519_026.png,Atelectasis|Effusion|Infiltration,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_026.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006519_027.png,No Finding,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_027.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_028.png,No Finding,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_028.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006519_029.png,Atelectasis|Effusion,6519,59,M,AP,C:\Users\fcaka\Downloads\nih\images_003\images\00006519_029.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006555_000.png,No Finding,6555,64,M,PA,C:\Users\fcaka\Downloads\nih\images_003\images\00006555_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006611_000.png,No Finding,6611,47,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006611_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006619_000.png,No Finding,6619,19,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006619_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006625_000.png,No Finding,6625,14,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006625_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006649_000.png,Effusion|Infiltration,6649,1,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00006649_000.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00006698_000.png,No Finding,6698,24,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006698_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006706_000.png,No Finding,6706,18,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006706_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006706_001.png,No Finding,6706,18,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00006706_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006706_002.png,No Finding,6706,18,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00006706_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006706_003.png,No Finding,6706,18,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006706_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006733_000.png,No Finding,6733,28,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006733_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006758_000.png,Atelectasis,6758,71,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00006758_000.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006758_001.png,Emphysema|Fibrosis|Infiltration,6758,71,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006758_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006758_002.png,Fibrosis,6758,73,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006758_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006758_003.png,No Finding,6758,75,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006758_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006791_000.png,No Finding,6791,34,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006791_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006791_001.png,No Finding,6791,36,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006791_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006791_002.png,No Finding,6791,36,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006791_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006791_003.png,No Finding,6791,37,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006791_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006791_004.png,Atelectasis,6791,38,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006791_004.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006791_005.png,No Finding,6791,41,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006791_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00006791_006.png,Nodule|Pneumothorax,6791,42,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006791_006.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00006862_000.png,Cardiomegaly|Effusion,6862,61,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006862_000.png,0.0,1.0,1.0,0.0,0.0,0.0,0.0,val
+00006946_000.png,Effusion,6946,63,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00006946_000.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00007013_000.png,No Finding,7013,50,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007013_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007049_000.png,Effusion,7049,66,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007049_000.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00007097_000.png,No Finding,7097,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007097_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007105_000.png,No Finding,7105,29,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007105_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007115_000.png,No Finding,7115,68,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007115_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007167_000.png,Atelectasis|Hernia|Mass,7167,48,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007167_000.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007167_001.png,No Finding,7167,49,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007167_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007167_002.png,No Finding,7167,50,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007167_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007167_003.png,No Finding,7167,50,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007167_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007167_004.png,No Finding,7167,50,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007167_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007174_000.png,No Finding,7174,62,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007174_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007174_001.png,No Finding,7174,62,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007174_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007197_000.png,No Finding,7197,46,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007197_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007268_000.png,Nodule,7268,40,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007268_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007268_001.png,No Finding,7268,40,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007268_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007268_002.png,No Finding,7268,40,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007268_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_000.png,Atelectasis,7340,64,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_000.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_001.png,No Finding,7340,64,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_002.png,No Finding,7340,64,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_003.png,No Finding,7340,64,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_004.png,No Finding,7340,64,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_005.png,No Finding,7340,64,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_006.png,No Finding,7340,64,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_007.png,No Finding,7340,64,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_008.png,No Finding,7340,64,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_009.png,No Finding,7340,64,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_010.png,Atelectasis,7340,65,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_010.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_011.png,No Finding,7340,65,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_011.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_012.png,Atelectasis,7340,65,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_012.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007340_013.png,Infiltration|Pneumonia,7340,65,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_013.png,0.0,0.0,0.0,1.0,0.0,0.0,0.0,val
+00007340_014.png,Effusion|Pneumonia,7340,65,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_014.png,0.0,0.0,1.0,1.0,0.0,0.0,0.0,val
+00007340_015.png,No Finding,7340,65,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007340_015.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007394_000.png,Nodule,7394,45,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007394_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007394_001.png,Nodule,7394,46,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007394_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007394_002.png,No Finding,7394,49,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007394_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007394_003.png,Infiltration|Mass|Nodule,7394,53,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007394_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007436_000.png,No Finding,7436,42,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007436_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007517_000.png,No Finding,7517,53,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007517_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007529_000.png,Fibrosis|Nodule,7529,70,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007529_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007599_000.png,No Finding,7599,50,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007599_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007661_000.png,No Finding,7661,33,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007661_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007683_000.png,No Finding,7683,74,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007683_001.png,No Finding,7683,74,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007683_002.png,No Finding,7683,74,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007683_003.png,No Finding,7683,74,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007683_004.png,Effusion,7683,74,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_004.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00007683_005.png,Emphysema,7683,74,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007683_006.png,Emphysema,7683,74,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007683_007.png,No Finding,7683,74,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_007.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007683_008.png,No Finding,7683,74,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007683_009.png,Infiltration,7683,74,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007683_010.png,No Finding,7683,74,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007683_010.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007708_000.png,No Finding,7708,28,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007708_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007708_001.png,No Finding,7708,29,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007708_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007708_002.png,No Finding,7708,30,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007708_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007708_003.png,No Finding,7708,31,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007708_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007708_004.png,No Finding,7708,31,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007708_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007708_005.png,No Finding,7708,31,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007708_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007708_006.png,Atelectasis|Consolidation|Effusion,7708,30,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007708_006.png,1.0,0.0,1.0,0.0,0.0,1.0,0.0,val
+00007708_007.png,Atelectasis|Effusion|Infiltration,7708,30,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007708_007.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00007708_008.png,No Finding,7708,32,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007708_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007708_009.png,No Finding,7708,33,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007708_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007758_000.png,No Finding,7758,47,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007758_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007813_000.png,No Finding,7813,41,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007813_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007837_000.png,Mass,7837,62,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007837_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007837_001.png,No Finding,7837,62,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007837_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007837_002.png,No Finding,7837,62,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00007837_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007876_000.png,No Finding,7876,40,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007876_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007905_000.png,No Finding,7905,17,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007905_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007936_000.png,Mass,7936,68,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007936_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00007936_001.png,No Finding,7936,71,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00007936_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008025_000.png,No Finding,8025,29,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008025_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008025_001.png,No Finding,8025,29,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008025_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008025_002.png,No Finding,8025,29,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008025_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008025_003.png,No Finding,8025,29,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008025_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008025_004.png,No Finding,8025,29,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008025_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008041_000.png,No Finding,8041,47,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008041_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008041_001.png,No Finding,8041,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008041_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008069_000.png,No Finding,8069,41,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008069_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008069_001.png,No Finding,8069,41,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008069_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008069_002.png,No Finding,8069,41,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008069_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008069_003.png,No Finding,8069,41,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008069_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008069_004.png,Effusion,8069,41,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008069_004.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008086_000.png,No Finding,8086,44,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008086_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008132_000.png,No Finding,8132,15,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008132_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008180_000.png,No Finding,8180,48,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008180_001.png,No Finding,8180,48,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008180_002.png,Atelectasis,8180,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_002.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008180_003.png,Atelectasis,8180,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_003.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008180_004.png,Atelectasis,8180,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_004.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008180_005.png,No Finding,8180,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008180_006.png,Atelectasis|Pneumothorax,8180,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_006.png,1.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00008180_007.png,Atelectasis|Pneumothorax,8180,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_007.png,1.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00008180_008.png,Atelectasis|Pneumothorax,8180,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_008.png,1.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00008180_009.png,Atelectasis|Pneumothorax,8180,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_009.png,1.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00008180_010.png,No Finding,8180,48,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008180_010.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008203_000.png,No Finding,8203,50,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008203_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008227_000.png,No Finding,8227,4,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008227_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008239_000.png,No Finding,8239,73,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008239_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008241_000.png,No Finding,8241,40,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008241_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008288_000.png,No Finding,8288,54,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008288_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008308_000.png,No Finding,8308,25,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008308_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008352_000.png,Effusion|Nodule,8352,67,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008352_000.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008352_001.png,Infiltration,8352,67,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008352_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008352_002.png,Atelectasis|Effusion,8352,67,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008352_002.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008352_003.png,Effusion,8352,67,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008352_003.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008352_004.png,Effusion,8352,67,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008352_004.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008352_005.png,Atelectasis|Consolidation|Effusion,8352,67,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008352_005.png,1.0,0.0,1.0,0.0,0.0,1.0,0.0,val
+00008376_000.png,Pneumothorax,8376,68,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008376_000.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00008376_001.png,Pneumothorax,8376,68,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008376_001.png,0.0,0.0,0.0,0.0,1.0,0.0,0.0,val
+00008387_000.png,No Finding,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008387_001.png,Infiltration,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008387_002.png,Effusion|Infiltration,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_002.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008387_003.png,Effusion|Infiltration,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_003.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008387_004.png,Atelectasis|Effusion,8387,42,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_004.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008387_005.png,Effusion|Infiltration,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_005.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008387_006.png,Atelectasis|Consolidation|Effusion,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_006.png,1.0,0.0,1.0,0.0,0.0,1.0,0.0,val
+00008387_007.png,Atelectasis|Effusion|Infiltration,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_007.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008387_008.png,Atelectasis|Infiltration,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_008.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008387_009.png,No Finding,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_009.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008387_010.png,Atelectasis,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_010.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008387_011.png,Atelectasis,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_011.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008387_012.png,Infiltration,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_012.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008387_013.png,No Finding,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_013.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008387_014.png,Atelectasis|Effusion|Infiltration|Pneumonia,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_014.png,1.0,0.0,1.0,1.0,0.0,0.0,0.0,val
+00008387_015.png,Infiltration,8387,42,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_015.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008387_016.png,Effusion,8387,42,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_016.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008387_017.png,Atelectasis,8387,42,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_017.png,1.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008387_018.png,Atelectasis|Effusion|Infiltration|Pneumonia,8387,43,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008387_018.png,1.0,0.0,1.0,1.0,0.0,0.0,0.0,val
+00008393_000.png,No Finding,8393,46,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008393_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008428_000.png,No Finding,8428,61,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008428_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008471_000.png,Effusion|Infiltration|Mass|Pleural_Thickening,8471,68,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008471_000.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00008493_000.png,No Finding,8493,37,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008493_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008548_000.png,No Finding,8548,35,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008548_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008619_000.png,No Finding,8619,43,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008619_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008640_000.png,Pleural_Thickening,8640,4,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008640_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008703_000.png,No Finding,8703,55,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008703_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008709_000.png,No Finding,8709,39,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008709_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008755_000.png,Emphysema,8755,57,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008755_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008755_001.png,Emphysema,8755,60,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008755_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008758_000.png,No Finding,8758,50,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008758_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008769_000.png,No Finding,8769,50,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008769_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008839_000.png,No Finding,8839,52,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008839_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008886_000.png,Pleural_Thickening,8886,57,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008886_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008916_000.png,Cardiomegaly,8916,43,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008916_000.png,0.0,1.0,0.0,0.0,0.0,0.0,0.0,val
+00008950_000.png,Nodule,8950,51,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008950_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008950_001.png,No Finding,8950,51,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008950_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008950_002.png,No Finding,8950,51,F,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008950_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008954_000.png,No Finding,8954,40,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008954_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008977_000.png,No Finding,8977,43,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00008977_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00008993_000.png,No Finding,8993,2,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00008993_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00009047_000.png,Atelectasis|Cardiomegaly|Effusion|Infiltration,9047,61,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00009047_000.png,1.0,1.0,1.0,0.0,0.0,0.0,0.0,val
+00009093_000.png,Mass,9093,25,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00009093_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00009093_001.png,No Finding,9093,25,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00009093_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00009093_002.png,Mass,9093,26,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00009093_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00009093_003.png,No Finding,9093,26,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00009093_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00009093_004.png,Mass,9093,27,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00009093_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00009093_005.png,No Finding,9093,27,M,AP,C:\Users\fcaka\Downloads\nih\images_004\images\00009093_005.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00009093_006.png,No Finding,9093,26,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00009093_006.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00009131_000.png,No Finding,9131,16,M,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00009131_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00009160_000.png,No Finding,9160,44,F,PA,C:\Users\fcaka\Downloads\nih\images_004\images\00009160_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028197_000.png,No Finding,28197,30,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028197_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028197_001.png,No Finding,28197,30,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028197_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028197_002.png,Infiltration,28197,30,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028197_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028197_003.png,No Finding,28197,30,M,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00028197_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028268_000.png,Infiltration,28268,32,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028268_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028431_000.png,No Finding,28431,59,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028431_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028431_001.png,No Finding,28431,59,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028431_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028431_002.png,Consolidation,28431,59,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00028431_002.png,0.0,0.0,0.0,0.0,0.0,1.0,0.0,val
+00028431_003.png,Edema,28431,59,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00028431_003.png,0.0,0.0,0.0,0.0,0.0,0.0,1.0,val
+00028431_004.png,No Finding,28431,59,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00028431_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028491_000.png,Infiltration,28491,44,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028491_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028670_000.png,Infiltration,28670,41,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028670_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028777_000.png,No Finding,28777,63,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028777_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028777_001.png,Infiltration,28777,63,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028777_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028777_002.png,No Finding,28777,63,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028777_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028995_000.png,Infiltration,28995,21,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028995_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028995_001.png,No Finding,28995,21,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028995_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028995_002.png,No Finding,28995,21,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028995_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028995_003.png,Effusion|Mass,28995,21,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028995_003.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00028995_004.png,No Finding,28995,21,M,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00028995_004.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00028995_005.png,Atelectasis|Effusion|Infiltration,28995,22,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028995_005.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00028995_006.png,Atelectasis|Effusion|Mass,28995,22,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028995_006.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00028995_007.png,Cardiomegaly|Effusion|Infiltration,28995,22,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028995_007.png,0.0,1.0,1.0,0.0,0.0,0.0,0.0,val
+00028995_008.png,Infiltration,28995,22,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00028995_008.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029097_000.png,Atelectasis|Effusion,29097,60,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029097_000.png,1.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00029097_001.png,No Finding,29097,61,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029097_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029097_002.png,No Finding,29097,61,M,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029097_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029151_000.png,Infiltration,29151,46,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029151_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029326_000.png,Nodule,29326,50,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029326_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029326_001.png,No Finding,29326,51,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029326_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029326_002.png,Infiltration,29326,51,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029326_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029326_003.png,No Finding,29326,50,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029326_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029326_004.png,Effusion,29326,50,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029326_004.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00029326_005.png,Effusion,29326,51,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029326_005.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00029519_000.png,No Finding,29519,34,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029519_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029519_001.png,Infiltration,29519,35,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029519_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029519_002.png,Infiltration,29519,35,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029519_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029586_000.png,Infiltration,29586,62,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029586_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029586_001.png,Infiltration,29586,62,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029586_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029623_000.png,Infiltration,29623,34,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029623_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029628_000.png,No Finding,29628,35,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029628_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029628_001.png,Infiltration|Pneumonia,29628,35,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029628_001.png,0.0,0.0,0.0,1.0,0.0,0.0,0.0,val
+00029628_002.png,Infiltration,29628,35,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029628_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029628_003.png,No Finding,29628,35,M,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029628_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029795_000.png,No Finding,29795,48,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029795_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029795_001.png,No Finding,29795,48,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029795_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029795_002.png,No Finding,29795,48,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029795_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029795_003.png,Effusion,29795,48,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029795_003.png,0.0,0.0,1.0,0.0,0.0,0.0,0.0,val
+00029795_004.png,Effusion|Infiltration|Pneumonia,29795,48,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029795_004.png,0.0,0.0,1.0,1.0,0.0,0.0,0.0,val
+00029795_005.png,Edema|Effusion|Infiltration,29795,48,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029795_005.png,0.0,0.0,1.0,0.0,0.0,0.0,1.0,val
+00029901_000.png,No Finding,29901,48,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029901_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029901_001.png,No Finding,29901,48,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029901_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029901_002.png,No Finding,29901,48,M,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029901_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029901_003.png,No Finding,29901,48,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029901_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029901_004.png,Consolidation|Nodule|Pneumonia,29901,48,M,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00029901_004.png,0.0,0.0,0.0,1.0,0.0,1.0,0.0,val
+00029933_000.png,Emphysema,29933,66,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029933_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029933_001.png,No Finding,29933,66,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029933_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00029933_002.png,No Finding,29933,66,M,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00029933_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030105_000.png,Infiltration,30105,40,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00030105_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030105_001.png,Nodule,30105,40,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00030105_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030105_002.png,No Finding,30105,40,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00030105_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030484_000.png,No Finding,30484,47,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00030484_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030484_001.png,Infiltration|Nodule,30484,47,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00030484_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030484_002.png,No Finding,30484,47,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00030484_002.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030484_003.png,No Finding,30484,46,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00030484_003.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030494_000.png,Infiltration,30494,11,F,AP,C:\Users\fcaka\Downloads\nih\images_012\images\00030494_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030580_000.png,Infiltration,30580,63,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00030580_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030580_001.png,No Finding,30580,64,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00030580_001.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030586_000.png,Nodule,30586,62,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00030586_000.png,0.0,0.0,0.0,0.0,0.0,0.0,0.0,val
+00030774_000.png,Consolidation,30774,44,F,PA,C:\Users\fcaka\Downloads\nih\images_012\images\00030774_000.png,0.0,0.0,0.0,0.0,0.0,1.0,0.0,val

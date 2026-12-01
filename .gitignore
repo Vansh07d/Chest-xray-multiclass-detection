@@ -1,0 +1,66 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and linting cache
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Python package build files
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Datasets and medical images
+data/
+dataset/
+datasets/
+*.dcm
+*.dicom
+
+# Trained model weights
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.safetensors
+*.onnx
+*.pkl
+*.joblib
+
+# Training and evaluation outputs
+checkpoints/
+runs/
+outputs/
+logs/
+artifacts/
+wandb/
+*.log
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

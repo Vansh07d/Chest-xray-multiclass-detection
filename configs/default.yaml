@@ -1,0 +1,88 @@
+# ---------------------------------------------------------------------------
+# Default configuration. Override any value from the CLI:
+#   cxr train --config configs/default.yaml --set model.backbone=convnext_tiny train.loss=focal
+# ---------------------------------------------------------------------------
+paths:
+  nih_root: C:/Users/fcaka/Downloads/nih       # folder with Data_Entry_2017.csv, train_val_list.txt, test_list.txt,
+                                      # BBox_List_2017.csv and images_*/images/*.png (any depth is fine)
+  chexpert_root: null                 # folder containing train.csv / valid.csv (CheXpert-v1.0-small)
+  mimic_root: null                    # optional: MIMIC-CXR-JPG root (needs PhysioNet credentialing)
+  work_dir: ./work                    # splits, caches and runs live here (point to persistent storage)
+
+data:
+  classes: [Atelectasis, Cardiomegaly, Effusion, Pneumonia, Pneumothorax, Consolidation, Edema]
+  image_size: 224                     # 224..320 (ViT is fixed at 224)
+  val_fraction: 0.10                  # of train_val *patients*
+  split_seed: 42
+  on_patient_overlap: drop            # drop | error  -> if a test patient also appears in train_val
+  num_workers: 4
+  max_images: null                    # debug: keep only N images per split (patient-consistent)
+  cache:
+    enabled: false                    # uint8 memmap of resized images -> much faster epochs on Colab/Kaggle
+    size: 256                         # must be >= data.image_size
+
+model:
+  backbone: densenet121               # densenet121 | efficientnet_b0 | convnext_tiny | vit_b_16 (optional)
+  pretrained: true
+  dropout: 0.0
+
+train:
+  loss: weighted_bce                  # bce | weighted_bce | focal
+  focal_alpha: 0.25
+  focal_gamma: 2.0
+  max_pos_weight: null                # optional cap for neg/pos weights
+  batch_size: 32
+  head_epochs: 2                      # stage 1: backbone frozen
+  finetune_epochs: 20                 # stage 2: everything trainable (early stopping applies)
+  lr_head: 1.0e-3
+  lr_finetune: 1.0e-4
+  weight_decay: 0.0
+  scheduler: plateau                  # plateau | cosine | none
+  plateau_factor: 0.1
+  plateau_patience: 1
+  early_stopping_patience: 4          # on validation macro-AUROC
+  amp: true
+  grad_clip: 1.0
+  seed: 0
+  deterministic: false
+  tensorboard: false
+  augment:
+    rotation_deg: 10
+    translate: 0.05
+    scale: [0.95, 1.05]
+    brightness: 0.1
+    contrast: 0.1
+    # no horizontal flip on purpose: it would move the heart to the wrong side
+
+eval:
+  threshold_strategy: youden          # youden | f1   (chosen on validation set only)
+  n_bootstrap: 1000                   # patient-level (cluster) bootstrap
+  ci: 0.95
+  batch_size: 64
+
+gradcam:
+  min_dev_images: 30                  # dev boxes come from validation patients; if fewer images than this,
+  dev_fraction_fallback: 0.3          # fall back to a patient-level split of the test boxes
+  thresholds: [0.2, 0.3, 0.4, 0.5, 0.6, 0.7]
+  box_mode: all                       # all | largest   connected components -> boxes
+  min_component_frac: 0.002
+  grid: 256                           # rasterisation grid used for IoU / pointing game
+  pointing_tolerance_px: 0            # in grid pixels
+  iou_hit_thresholds: [0.1, 0.3, 0.5]
+  randomization: [head, full]         # model-weight randomisation sanity checks
+  n_examples: 12
+
+external:
+  chexpert_csvs: [valid.csv]          # add train.csv for a larger (report-labelled) external set
+  uncertain_policy: zeros             # zeros | ones | ignore   (CheXpert -1 labels)
+  frontal_only: true
+  max_images: null                    # patient-level subsample for big csvs (e.g. 20000)
+  mimic_split: test
+
+experiments:                          # used by `cxr grid`
+  seeds: [0]
+  backbones: [densenet121, efficientnet_b0, convnext_tiny]
+  losses: [bce, weighted_bce, focal]
+  loss_ablation_backbone: densenet121
+  include_scratch_baseline: true      # DenseNet121 without ImageNet weights (convergence comparison)
+  include_vit: false

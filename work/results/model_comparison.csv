@@ -1,0 +1,2 @@
+backbone,loss,pretrained,mean,std,count
+densenet121,weighted_bce,True,0.7377,0.0036,2

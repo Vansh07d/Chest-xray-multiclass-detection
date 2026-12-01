@@ -1,0 +1,2 @@
+run,vs,macro_auroc_diff,ci_lo,ci_hi,ci_excludes_0
+dn121_v2,densenet121_weighted_bce_s0,0.005074468492876072,-0.016110576293179243,0.025713816957978676,False

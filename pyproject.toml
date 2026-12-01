@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cxr-pipeline"
+version = "1.0.0"
+description = "Multi-label chest X-ray classification with Grad-CAM localization scoring and external validation"
+requires-python = ">=3.9"
+dependencies = [
+  "torch>=2.0",
+  "torchvision>=0.15",
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "scipy",
+  "pillow",
+  "opencv-python-headless",
+  "matplotlib",
+  "pyyaml",
+  "tqdm",
+  "tabulate",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+tb = ["tensorboard"]
+
+[project.scripts]
+cxr = "cxr.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cxr*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110

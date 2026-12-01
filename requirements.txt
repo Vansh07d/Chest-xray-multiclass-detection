@@ -1,0 +1,13 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+scikit-learn
+scipy
+pillow
+opencv-python-headless
+matplotlib
+pyyaml
+tqdm
+tabulate
+# dev: pytest ruff   |   optional: tensorboard

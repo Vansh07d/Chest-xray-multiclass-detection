@@ -1,0 +1,117 @@
+{
+  "n_missing_images": 70000,
+  "classes": [
+    "Atelectasis",
+    "Cardiomegaly",
+    "Effusion",
+    "Pneumonia",
+    "Pneumothorax",
+    "Consolidation",
+    "Edema"
+  ],
+  "overlap_patients_test_vs_trainval": 0,
+  "splits": {
+    "train": {
+      "images": 8189,
+      "patients": 2473,
+      "prevalence": {
+        "Atelectasis": 0.10086701810359955,
+        "Cardiomegaly": 0.01904994435608387,
+        "Effusion": 0.08780071139335632,
+        "Pneumonia": 0.010013432241976261,
+        "Pneumothorax": 0.03333740308880806,
+        "Consolidation": 0.033703748136758804,
+        "Edema": 0.010013432241976261
+      },
+      "positives": {
+        "Atelectasis": 826,
+        "Cardiomegaly": 156,
+        "Effusion": 719,
+        "Pneumonia": 82,
+        "Pneumothorax": 273,
+        "Consolidation": 276,
+        "Edema": 82
+      }
+    },
+    "val": {
+      "images": 815,
+      "patients": 276,
+      "prevalence": {
+        "Atelectasis": 0.089570552110672,
+        "Cardiomegaly": 0.017177913337945938,
+        "Effusion": 0.10184048861265182,
+        "Pneumonia": 0.013496932573616505,
+        "Pneumothorax": 0.039263803511857986,
+        "Consolidation": 0.025766871869564056,
+        "Edema": 0.011042945086956024
+      },
+      "positives": {
+        "Atelectasis": 73,
+        "Cardiomegaly": 14,
+        "Effusion": 83,
+        "Pneumonia": 11,
+        "Pneumothorax": 32,
+        "Consolidation": 21,
+        "Edema": 9
+      }
+    },
+    "test": {
+      "images": 2309,
+      "patients": 430,
+      "prevalence": {
+        "Atelectasis": 0.09571243077516556,
+        "Cardiomegaly": 0.0762234702706337,
+        "Effusion": 0.14941532909870148,
+        "Pneumonia": 0.016890428960323334,
+        "Pneumothorax": 0.07405803352594376,
+        "Consolidation": 0.05716760456562042,
+        "Edema": 0.02425292320549488
+      },
+      "positives": {
+        "Atelectasis": 221,
+        "Cardiomegaly": 176,
+        "Effusion": 345,
+        "Pneumonia": 39,
+        "Pneumothorax": 171,
+        "Consolidation": 132,
+        "Edema": 56
+      }
+    }
+  },
+  "boxes": {
+    "per_class_per_split": {
+      "Atelectasis": {
+        "test": 11
+      },
+      "Cardiomegaly": {
+        "test": 22
+      },
+      "Effusion": {
+        "test": 12
+      },
+      "Pneumonia": {
+        "test": 8
+      },
+      "Pneumothorax": {
+        "test": 8
+      }
+    },
+    "classes_without_boxes": [
+      "Consolidation",
+      "Edema"
+    ]
+  },
+  "box_classes_expected": [
+    "Atelectasis",
+    "Cardiomegaly",
+    "Effusion",
+    "Pneumonia",
+    "Pneumothorax"
+  ],
+  "split_seed": 42,
+  "checksums": {
+    "train.csv": "133c289ccc1fbbc4dae56ea5dbadcacbd2814cf2",
+    "val.csv": "9b47113d31ebe0d4c01e6da0155117e7ed5ffd48",
+    "test.csv": "d98ac1d02ff36fa0065d27f0531fd20f6b783d15"
+  }
+}
